@@ -35,4 +35,5 @@ experience
 ├── purdue      teaching assistant, blockchain        2025
 └── fountain    swe &amp; product intern, trading infra   2025
 </pre>
+
 [gl00m.dev](https://gl00m.dev) · [x / twitter](https://x.com/gl00mt1t4n)
