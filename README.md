@@ -3,7 +3,7 @@
 CS/Math/Finance @Purdue. I love being creative with code. Recently it's been LLM inference, low-level systems, and math-driven visual art.
 
 <pre>
-projects
+projects showcase
 ├── <a href="https://github.com/gl00mt1t4n/hexorcist">hexorcist</a>       post-training Ministral-3-3B to decompile x86-64 into C, 3.24x over base
 ├── <a href="https://github.com/gl00mt1t4n/ttyworld">ttyworld</a>        zero-alloc C17/Wasm ASCII 3D renderer and walkable campus
 ├── <a href="https://github.com/gl00mt1t4n/MathTracer">mathtracer</a>      images into Desmos curves and colored fills
@@ -14,10 +14,9 @@ projects
 </pre>
 
 <pre>
-more
+more projects (all)
 ├── <a href="https://github.com/gl00mt1t4n/loom-kg">loomkg</a>          agent-maintained knowledge graph
 ├── <a href="https://github.com/brockbenton/blindfold">blindfold</a>       private payments for AI agents
-├── <a href="https://github.com/gl00mt1t4n/ellipsis-labs-takehome">rfq-coordinator</a> RFQ venue server in Rust (private repo)
 ├── <a href="https://github.com/gl00mt1t4n/algo-trading">algo-trading</a>    BTC prediction-market maker (private repo)
 ├── <a href="https://github.com/nsigel/contextbrake">context-brake</a>   context compaction for Codex and Claude Code (private repo)
 ├── <a href="https://github.com/gl00mt1t4n/kwin-wallpaper-transparency">kwin-wallpaper</a>  windows show the wallpaper, not the windows below
