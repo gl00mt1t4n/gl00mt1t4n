@@ -2,7 +2,7 @@
 
 <sub>my commits play game of life up there</sub>
 
-I like systems, ml, quant stuff
+I like systems, ml, quant stuff · [gl00m.dev](https://gl00m.dev)
 
 <pre>projects showcase
 <details><summary><b>hexorcist</b>         post-training Ministral-3-3B to decompile x86-64 into C</summary>    ├── 29.3% untouched release pass@1, 3.24x over base; 4.5x on -O3; 66% fewer crashes
