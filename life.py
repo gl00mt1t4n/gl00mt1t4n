@@ -16,13 +16,14 @@ USER = "gl00mt1t4n"
 CELL, COLS, ROWS = 11, 76, 18
 W, H = COLS * CELL, ROWS * CELL
 MASK = (2, 23, 5, 13)  # wordmark box in cells: col0, col1, row0, row1 (exclusive); nothing lives here
+GEN_MASK = (COLS - 6, COLS, ROWS - 2, ROWS)  # bottom-right corner for 'gen N' label
 CAL_COL, CAL_ROW = COLS - 53, 5  # the calendar's 53 weeks x 7 days sit right of the wordmark
 MIN_ALIVE, MAX_DROP = 25, 60
 HERE = Path(__file__).parent
 
 
 def masked(c, r):
-    return MASK[0] <= c < MASK[1] and MASK[2] <= r < MASK[3]
+    return (MASK[0] <= c < MASK[1] and MASK[2] <= r < MASK[3]) or (GEN_MASK[0] <= c < GEN_MASK[1] and GEN_MASK[2] <= r < GEN_MASK[3])
 
 
 def calendar():
